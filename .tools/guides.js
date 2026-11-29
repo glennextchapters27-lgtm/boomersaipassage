@@ -73,54 +73,56 @@ ${say("Something personal", "Help me write a short note to my granddaughter for 
     ["How do I keep them safe from AI scams?", "Agree on the two rules above, and save a scam-check request in their Notes so they ask the AI before clicking any link."]]
 },
 {
-  slug: "thanksgiving",
-  title: "How to Use AI for Thanksgiving: 13 Things to Ask (Exact Words) | The Boomer's AI Passage",
-  desc: "Thirteen easy ways to let a free AI helper handle Thanksgiving busywork: a shopping list, recipe cards, a cooking timeline, a grace or toast, games for the grandkids. Copy the exact words.",
-  eyebrow: "Thanksgiving · Thursday, November 26",
-  h1: "Let AI help with Thanksgiving.",
-  lede: "Keep the traditions. Let AI do the busywork. Thirteen things to ask, with the exact words to copy.",
+  slug: "christmas-hanukkah",
+  title: "How to Use AI for Christmas and Hanukkah: 14 Things to Ask (Exact Words) | The Boomer's AI Passage",
+  desc: "Fourteen easy ways to let a free AI helper handle holiday busywork: Christmas card notes, a holiday letter, a Hanukkah greeting, gift lists, a dinner timeline, games for the grandkids. Copy the exact words.",
+  eyebrow: "Hanukkah begins Friday, Dec 4 · Christmas Friday, Dec 25",
+  h1: "Let AI help with Christmas and Hanukkah.",
+  lede: "Keep the traditions. Let AI do the busywork. Fourteen things to ask, with the exact words to copy.",
   answer: "Open any free AI helper (ChatGPT, Claude or Gemini), copy one of the requests below, change the details, and press Enter. It answers in seconds.",
   body: () => `
 <div class="example" id="example">
 <span class="eyebrow">See it work, start to finish</span>
-<h2>Example: when to thaw the turkey</h2>
+<h2>Example: warming the Christmas ham</h2>
 <ol class="steps">
 <li><b>Tap the green "Ask ChatGPT" button</b> below. ChatGPT opens in a new tab with the question already typed in. No account needed.</li>
-<li><b>Change the details to fit you.</b> Your turkey's weight, your dinner time.</li>
+<li><b>Change the details to fit you.</b> Your ham's weight, your dinner time.</li>
 <li><b>Send it.</b> Tap the arrow, or press Enter. Wait a few seconds.</li>
 </ol>
-${say("Your question", "I have a 16-pound frozen turkey and we eat Thursday at 3 p.m. When do I move it to the fridge, and what if I forgot?")}
+${say("Your question", "I have an 8-pound fully cooked spiral ham and we eat Christmas Day at 2 p.m. When does it go in the oven, at what temperature, and how do I keep it from drying out?")}
 <div class="sample">
 <p><b>What you'll get back (a sample; yours will be worded a little differently):</b></p>
-<p><b>Move it to the fridge by Sunday morning.</b> A 16-pound turkey needs about 4 days in the refrigerator, about 1 day for every 4 to 5 pounds. Leave it in its wrapper, on a tray, on the bottom shelf. Starting a day early is fine: a thawed turkey keeps 1 to 2 days in the fridge.</p>
-<p><b>If you forgot:</b> thaw it in cold water. Keep it wrapped, cover it with cold tap water, and change the water every 30 minutes. Allow about 30 minutes per pound, so about 8 hours. Then cook it right away. For a 3 p.m. dinner, start very early Thursday morning.</p>
-<p><b>Last resort:</b> you can cook it frozen. It's safe, but it takes about 50% longer. Never thaw it on the counter.</p>
+<p><b>Put it in around 11:30 a.m.</b> A fully cooked spiral ham only needs warming. Set the oven to 325°F, set the ham cut side down in a pan, and wrap it tightly in heavy foil so it stays moist. Plan on about 10 to 18 minutes per pound, so roughly 1½ to 2½ hours for 8 pounds.</p>
+<p><b>How to know it's ready:</b> a meat thermometer in the thickest part reads 140°F. Start checking after about 1 hour 20 minutes. Add the glaze in the last 15 to 20 minutes, uncovered.</p>
+<p><b>Good to know:</b> a fully cooked spiral ham is also safe to serve cold. Leftovers go in the fridge within 2 hours.</p>
 </div>
-<p class="note">Then keep talking to it, like a person. Try: "Make me a reminder list for Sunday through Thursday." Sample checked against <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/lets-talk-turkey-roasting" target="_blank" rel="noopener">USDA turkey guidance</a>.</p>
+<p class="note">Then keep talking to it, like a person. Try: "Now make me a timeline for the side dishes, with one oven." Sample checked against <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" target="_blank" rel="noopener">FoodSafety.gov</a> guidance.</p>
 </div>
-<h2>Before the day</h2>
-${say("Shopping list", "We're hosting 12 people for Thanksgiving: turkey, stuffing, mashed potatoes, green beans and two pies. Make me one shopping list, grouped by store aisle.")}
-${say("When to thaw the turkey", "I have a 16-pound frozen turkey and we eat Thursday at 3 p.m. When do I move it to the fridge, and what if I forgot?")}
+<h2>Cards and letters</h2>
+${say("Christmas card notes", "Write a short, personal note for each card: [name and one thing about them, one per line]. Two sentences each.")}
+${say("Family holiday letter", "Write our family holiday letter. This year: [3 or 4 bits of family news]. Warm, a little funny, under 250 words.")}
+${say("Hanukkah greeting", "Write a warm Hanukkah message for my grandchildren, with a simple line about why we light the candles. Short enough for a text.")}
+<h2>Gifts</h2>
+${say("Gift ideas", "Give me 10 gift ideas under $40 for my [grandson, age 12] who likes [soccer and video games].")}
+${say("Eight nights of gifts", "Help me plan small Hanukkah gifts for 8 nights for [2 grandkids, ages 6 and 9]. Mostly under $10, a few homemade, one bigger gift on the last night.")}
+${say("Gift list and budget", "Make me a simple gift list for [names] with a total budget of $[amount]. Show what's left after each gift.")}
 <h2>In the kitchen</h2>
 ${say("Grandma's recipe card", "[Take a photo of the handwritten card and upload it.] Type out this recipe clearly, and make it for 12 people.")}
-${say("Cooking timeline", "We're eating at 3 p.m. Make me a cooking timeline for a 16-pound turkey, stuffing, mashed potatoes and two pies, with one oven.")}
-${say("Leftovers", "I have leftover turkey, stuffing and cranberry sauce. Give me 3 easy recipes, with short ingredient lists.")}
-${say("A guest who can't eat gluten", "One guest can't eat gluten. Which of these dishes are safe, and how can I change the others? [list your dishes]")}
-<h2>At the table</h2>
-${say("A grace or toast", "Write a short Thanksgiving grace for our family. Warm, simple, and under one minute to read.")}
-${say("Table talk", "Give me 10 easy, kind conversation questions for a Thanksgiving table with ages 8 to 85.")}
-${say("Family memories", "Help me write a one-page story about my first Thanksgiving as a kid, from these notes: [your notes]. Keep my words where you can.")}
+${say("Christmas dinner timeline", "We're eating Christmas dinner at 2 p.m. Make me a cooking timeline for a ham, scalloped potatoes, green beans, rolls and two pies, with one oven.")}
+${say("Latkes for a crowd", "Give me an easy potato latke recipe for 10 people, and how to keep them warm and crisp while I fry the rest.")}
 <h2>With the grandkids</h2>
-${say("Games", "Suggest 5 indoor games for kids ages 6 to 12 after Thanksgiving dinner. No screens, nothing to buy.")}
-${say("Thank-you notes", "Help my grandkids write short thank-you notes to the cook. Give 3 simple examples they can copy.")}
-<h2>After the holiday</h2>
-${say("Black Friday scam check", "I got this text about a Black Friday deal or a package delivery: [paste it]. Is it a scam? What should I do? Don't tell me to click any link.")}
+${say("Dreidel rules", "Explain how to play dreidel in simple steps a 6-year-old can follow. What does each side mean?")}
+${say("Christmas Eve games", "Suggest 5 indoor games for kids ages 6 to 12 on Christmas Eve. No screens, nothing to buy.")}
+${say("A story for bedtime", "Write a short, cozy holiday bedtime story starring my grandkids [names] and our dog [name]. Five minutes to read aloud.")}
+<h2>Stay safe this season</h2>
+${say("Package scam check", "I got this text about a package delivery: [paste it]. Is it a scam? What should I do? Don't tell me to click any link.")}
 ${say("Medicare deadline", "Medicare open enrollment ends December 7. Explain in plain words what I should compare before then.")}
-<p class="note">AI can make mistakes. Check cooking times and food safety with a trusted source, and never type in account numbers or passwords.</p>
+<p class="note">AI can make mistakes. Check cooking times and food safety with a trusted source, and never type in account numbers or passwords. And <a href="/family-code-word/">pick a family code word</a> before the holiday scam calls start.</p>
 <p>New to AI? <a href="/start/">Start here: what it is, in five minutes</a>.</p>`,
   faq: [
-    ["Can AI really read Grandma's handwritten recipe card?", "Usually, yes. Take a clear photo in good light, upload it to ChatGPT, Claude or Gemini, and ask it to type the recipe out. Check the result against the card."],
-    ["Which AI should I use for Thanksgiving planning?", "Any of the free big three works: ChatGPT (chatgpt.com), Claude (claude.ai) or Google Gemini (gemini.google.com)."],
+    ["Can AI write my Christmas card notes?", "Yes. Give it each person's name and one thing about them, and it writes a short, personal note for each. Read them over and change any words that don't sound like you."],
+    ["When is Hanukkah in 2026?", "Hanukkah begins at sundown on Friday, December 4, 2026, and ends at nightfall on Saturday, December 12. Christmas is Friday, December 25."],
+    ["Which AI should I use for holiday planning?", "Any of the free big three works: ChatGPT (chatgpt.com), Claude (claude.ai) or Google Gemini (gemini.google.com)."],
     ["Does it cost anything?", "No. The free versions handle everything on this page."]]
 },
 {

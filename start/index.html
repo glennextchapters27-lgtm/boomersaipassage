@@ -469,7 +469,7 @@ html.ts2{font-size:130%}html.ts2 body{font-size:26px}
       <a href="/news/">What's new<small>This month in AI</small></a>
     </div></details>
     <details class="dd"><summary>Holidays</summary><div class="dd-panel">
-      <a href="/thanksgiving/">Thanksgiving<small>13 things to ask AI</small></a>
+      <a href="/christmas-hanukkah/">Christmas &amp; Hanukkah<small>14 things to ask AI</small></a>
       <a href="/gift/">Christmas gift idea<small>The handbook</small></a>
       <a href="/set-up-ai-for-parents/">Set up AI for parents<small>In 20 minutes</small></a>
     </div></details>
@@ -479,7 +479,7 @@ html.ts2{font-size:130%}html.ts2 body{font-size:26px}
     <a href="/start/">Start here</a>
     <b>Find help</b><a href="/#find">Pick a problem</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a>
     <b>Learn the basics</b><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/words/">Word list</a><a href="/news/">What's new</a>
-    <b>Holidays</b><a href="/thanksgiving/">Thanksgiving</a><a href="/gift/">Christmas gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a>
+    <b>Holidays</b><a href="/christmas-hanukkah/">Christmas &amp; Hanukkah</a><a href="/gift/">Christmas gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a>
     <a class="btn btn-gold" href="/#buy" style="margin-top:8px;justify-content:center">Get the handbook</a>
   </div></details>
 </div></header>
@@ -637,7 +637,7 @@ html.ts2{font-size:130%}html.ts2 body{font-size:26px}
   <a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#173462" stroke="#e3b35a" stroke-width="2"/><path d="M9 27 Q20 7 31 27" fill="none" stroke="#e3b35a" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="18" r="4.2" fill="#e3b35a"/><path d="M8.5 29.5h23" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>The Boomer's <b>AI Passage</b></span></a>
   <p>From Curious to Confident. No hype. No jargon. Just what it can do for you.</p>
   <nav class="footlinks" aria-label="Footer">
-    <a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/thanksgiving/">Thanksgiving</a><a href="/gift/">Gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/news/">What's new</a><a href="/share/">Share your story</a><a href="https://theboomersaipassage.gumroad.com/l/wpfolg">The Handbook</a>
+    <a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/christmas-hanukkah/">Christmas &amp; Hanukkah</a><a href="/gift/">Gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/news/">What's new</a><a href="/share/">Share your story</a><a href="https://theboomersaipassage.gumroad.com/l/wpfolg">The Handbook</a>
   </nav>
   <p class="fine">Prices are US list prices checked in November 2026 and change often. Confirm on the tool's own site before you pay. No company can pay for a higher ranking. If we ever earn a fee from a link, we say so, and it never changes the order.</p>
 </div></footer>
@@ -1065,7 +1065,7 @@ renderTiles(0);
 $id("news").innerHTML = NEWS.map(n =>
   `<article class="news-item"><span class="date">${n.date}</span><h3>${n.title}</h3><p>${n.body}</p></article>`).join("");
 
-function nextStep(c){const box=c.closest(".say,.starter,.card,.opt-body")||c.parentElement;if(!box||box.nextElementSibling&&box.nextElementSibling.classList.contains("nextstep"))return;const d=document.createElement("div");d.className="nextstep";d.innerHTML='<p class="ns-ok">✓ Copied. Now get your answer in 3 steps:</p><ol><li><b>Tap one helper.</b> It opens in a new tab.<span class="ns-btns"><a class="btn" href="https://chatgpt.com" target="_blank" rel="noopener">Open ChatGPT</a><a class="btn" href="https://claude.ai" target="_blank" rel="noopener">Open Claude</a><a class="btn" href="https://gemini.google.com" target="_blank" rel="noopener">Open Gemini</a></span></li><li><b>Paste your question.</b> Tap the message box at the bottom. Press and hold, then tap <b>Paste</b>. (On a computer: click the box, then Ctrl+V, or Command+V on a Mac.)</li><li><b>Send it.</b> Change any details to fit you, then tap the arrow or press Enter. Your answer appears in a few seconds.</li></ol><p class="ns-foot">First time? <a href="/start/#signup">How to make a free account</a> · <a href="/thanksgiving/#example">See a full example</a></p>';box.after(d);}
+function nextStep(c){const box=c.closest(".say,.starter,.card,.opt-body")||c.parentElement;if(!box||box.nextElementSibling&&box.nextElementSibling.classList.contains("nextstep"))return;const d=document.createElement("div");d.className="nextstep";d.innerHTML='<p class="ns-ok">✓ Copied. Now get your answer in 3 steps:</p><ol><li><b>Tap one helper.</b> It opens in a new tab.<span class="ns-btns"><a class="btn" href="https://chatgpt.com" target="_blank" rel="noopener">Open ChatGPT</a><a class="btn" href="https://claude.ai" target="_blank" rel="noopener">Open Claude</a><a class="btn" href="https://gemini.google.com" target="_blank" rel="noopener">Open Gemini</a></span></li><li><b>Paste your question.</b> Tap the message box at the bottom. Press and hold, then tap <b>Paste</b>. (On a computer: click the box, then Ctrl+V, or Command+V on a Mac.)</li><li><b>Send it.</b> Change any details to fit you, then tap the arrow or press Enter. Your answer appears in a few seconds.</li></ol><p class="ns-foot">First time? <a href="/start/#signup">How to make a free account</a> · <a href="/christmas-hanukkah/#example">See a full example</a></p>';box.after(d);}
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]));}
 
 function show(p, typed){
