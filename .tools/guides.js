@@ -73,6 +73,62 @@ ${say("Something personal", "Help me write a short note to my granddaughter for 
     ["How do I keep them safe from AI scams?", "Agree on the two rules above, and save a scam-check request in their Notes so they ask the AI before clicking any link."]]
 },
 {
+  slug: "book",
+  title: "Welcome, Handbook Reader: Your Free Fridge Card | The Boomer's AI Passage",
+  desc: "Thanks for reading The Boomer's AI Passage handbook. Print your free fridge card, get one AI tip a week, and see this week's best AI tools for each job.",
+  eyebrow: "For handbook readers",
+  h1: "Welcome, reader. Here's your free fridge card.",
+  lede: "Thank you for reading the handbook. Here's a little extra to keep by the phone, plus the tools we update every week.",
+  answer: "Print the card below and put it on the fridge. Then add your email to get one easy AI tip a week, free.",
+  body: () => `
+<style>
+.fridge{border:4px dashed #173462;border-radius:16px;padding:22px 26px;margin:24px 0;background:#fff}
+.fridge h2{margin-top:0}.fridge ol{margin:.4em 0 1em 1.2em}.fridge li{margin:.25em 0}
+.fridge .rules{border-top:2px solid #e3b35a;padding-top:10px}
+.nlbox{background:#eef3fb;border:3px solid #173462;border-radius:14px;padding:18px 22px;margin:28px 0;text-align:center}
+@media print{body *{visibility:hidden}#fridge,#fridge *{visibility:visible}#fridge{position:absolute;left:0;top:0;width:100%;border-color:#000}.noprint{display:none}}
+</style>
+<div class="fridge" id="fridge">
+<h2>10 things to ask AI today</h2>
+<p>Open ChatGPT, Claude or Gemini. Type or say one of these.</p>
+<ol>
+<li>"Write a short thank-you note to my neighbor for shoveling our walk."</li>
+<li>"Plan 5 easy dinners for two this week, with one shopping list."</li>
+<li>"Explain this bill in plain words." (Upload a photo. Cover account numbers first.)</li>
+<li>"What questions should I ask my doctor about [your topic]?"</li>
+<li>"Is this text a scam?" (Paste it. Don't click the link.)</li>
+<li>"What is this plant?" (Upload a photo.)</li>
+<li>"Help me write a birthday card for my granddaughter, age 9."</li>
+<li>"Plan a 3-day trip to [place] for two, with easy walking."</li>
+<li>"Turn these notes into a short story about my first job: [notes]."</li>
+<li>"Explain [any word] like I'm smart but new to it."</li>
+</ol>
+<div class="rules"><p><b>Three rules:</b> Never type passwords or account numbers. Double-check health, money and legal answers with a real person. Hurry plus money means stop.</p>
+<p><b>Our family code word:</b> ______________________ &nbsp; (Ask for it on any call about money.)</p>
+<p><b>Free help, updated weekly:</b> boomersaipassage.com</p></div>
+</div>
+<p class="noprint"><button class="btn btn-gold" type="button" onclick="window.print()">Print the fridge card</button></p>
+<div class="nlbox noprint"><h2>Get one AI tip a week</h2>
+<p>One new thing to try in 5 minutes, the exact words to type, and a heads-up on new scams. Free. Unsubscribe anytime.</p>
+<script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="648843b3-0da9-4f16-bbc5-7b9eb105541f"></script>
+<noscript><p><a href="https://boomersaipassage.beehiiv.com/subscribe">Sign up here</a></p></noscript></div>
+<h2 class="noprint">What the book points you to</h2>
+<ul class="noprint">
+<li><a href="/picks/"><b>Our picks:</b> the best AI tool for each job</a>, checked every week. Tools change fast, so this lives here, not in the book.</li>
+<li><a href="/problems/"><b>Every problem</b></a>: pick yours and get the steps and the exact words.</li>
+<li><a href="/christmas-hanukkah/"><b>Christmas and Hanukkah</b></a>: card notes, the holiday letter, games for the grandkids.</li>
+<li><a href="/family-code-word/"><b>Family code word</b></a>: stop AI voice scams in 5 minutes.</li>
+</ul>
+<div class="noprint" style="background:#fff8ea;border:3px solid #e3b35a;border-radius:14px;padding:18px 22px;margin:28px 0"><h2>Know someone who'd like a copy?</h2>
+<p>It makes an easy gift for a sister, a neighbor or an old friend.</p>
+<div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Paperback, $12.99</a><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a></div></div>
+<p class="noprint">Has the book helped you? <a href="/share/">Share your Curious to Confident story</a>.</p>`,
+  faq: [
+    ["I bought the handbook. Where are the tool picks?", "Right here on the website, at boomersaipassage.com/picks/. We check them every week, so they stay current. The book teaches you how to ask; the website tells you which tool to use."],
+    ["Is the weekly email free?", "Yes. One short tip a week, no selling of your email, and you can unsubscribe anytime."],
+    ["Can I print the fridge card?", "Yes. Tap the Print button on this page. Only the card prints."]]
+},
+{
   slug: "christmas-hanukkah",
   title: "How to Use AI for Christmas and Hanukkah: 14 Things to Ask (Exact Words) | The Boomer's AI Passage",
   desc: "Fourteen easy ways to let a free AI helper handle holiday busywork: Christmas card notes, a holiday letter, a Hanukkah greeting, gift lists, a dinner timeline, games for the grandkids. Copy the exact words.",
