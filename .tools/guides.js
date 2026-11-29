@@ -98,6 +98,10 @@ ${say("Your question", "I have an 8-pound fully cooked spiral ham and we eat Chr
 </div>
 <p class="note">Then keep talking to it, like a person. Try: "Now make me a timeline for the side dishes, with one oven." Sample checked against <a href="https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures" target="_blank" rel="noopener">FoodSafety.gov</a> guidance.</p>
 </div>
+<div style="background:#fff8ea;border:3px solid #e3b35a;border-radius:14px;padding:18px 22px;margin:28px 0"><h2>A gift for the curious one in your family</h2>
+<p>All of this, and 100 more things to ask, in one easy-to-read handbook. Tuck it under the tree or in a Hanukkah gift bag.</p>
+<div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Give the paperback, $12.99</a><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a></div>
+<p class="note">Last-minute? The PDF arrives by email in seconds. Print it and put it in a card. <a href="/gift/">More about the gift →</a></p></div>
 <h2>Cards and letters</h2>
 ${say("Christmas card notes", "Write a short, personal note for each card: [name and one thing about them, one per line]. Two sentences each.")}
 ${say("Family holiday letter", "Write our family holiday letter. This year: [3 or 4 bits of family news]. Warm, a little funny, under 250 words.")}
