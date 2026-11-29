@@ -420,7 +420,24 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
 .askbtn{display:block;background:#10a37f;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.15rem;padding:14px 18px;border-radius:12px;text-align:center;box-shadow:0 2px 0 rgba(0,0,0,.15)}
 .askbtn small{display:block;font-weight:500;font-size:.9rem;opacity:.95;margin-top:2px}
 .askalt{font-size:.95rem}
+.hero .ask{background:#fff!important;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)!important;padding:28px!important;border-radius:14px;gap:12px;margin:24px 0 0}
+@media (max-width:600px){.hero .ask{padding:18px!important}}
 .copy.copy-sm{background:transparent;color:var(--navy);border:1.5px solid var(--navy);font-size:.9rem;padding:6px 12px;justify-self:start}
+.textsize{position:fixed;right:12px;bottom:12px;z-index:50;display:flex;align-items:center;gap:4px;background:#0f2240;color:#fff;border:2px solid #e3b35a;border-radius:999px;padding:4px 6px 4px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:16px}
+.textsize span{font-weight:700;margin-right:4px}
+.textsize button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:transparent;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.textsize button[data-ts="1"]{font-size:19px}.textsize button[data-ts="2"]{font-size:22px}
+.textsize button[aria-pressed="true"]{background:#e3b35a;color:#0f2240}
+html.ts1{font-size:115%}html.ts1 body{font-size:23px}
+html.ts2{font-size:130%}html.ts2 body{font-size:26px}
+@media (max-width:600px){.textsize span{display:none}.textsize{padding:4px}}
+@media print{.textsize{display:none}}
+.giftband{background:#fff8ea;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.giftbox{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.giftbox h2{margin:.3em 0}.giftfree{font-size:1rem}
+.giftopts{display:grid;gap:12px}.giftopts .btn{flex-direction:column;gap:2px}.giftopts small{font-weight:500;font-size:.9rem}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+@media (max-width:760px){.giftbox{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -431,13 +448,14 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
     <a href="/start/">Start here</a>
     <details class="dd"><summary>Find help</summary><div class="dd-panel">
       <a href="/#find">Pick a problem<small>Get the right AI and the words to type</small></a>
-      <a href="/problems/">Every problem<small>All 17, by step</small></a>
+      <a href="/problems/">Every problem<small>All 19, by step</small></a>
       <a href="/picks/">Our picks<small>Which AI for which job</small></a>
       <a href="/agents/">Agents report card<small>What AI can do on its own</small></a>
     </div></details>
     <details class="dd"><summary>Learn the basics</summary><div class="dd-panel">
       <a href="/start/">What is AI?<small>Five minutes, no jargon</small></a>
       <a href="/ai-safety/">Is AI safe?<small>Five rules before you start</small></a>
+      <a href="/family-code-word/">Family code word<small>Stop AI voice scams</small></a>
       <a href="/chatgpt-for-seniors/">ChatGPT guide<small>Step by step</small></a>
       <a href="/words/">Word list<small>AI words in plain English</small></a>
       <a href="/news/">What's new<small>This month in AI</small></a>
@@ -452,14 +470,14 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
   <details class="mobilenav"><summary aria-label="Menu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary><div class="dd-panel">
     <a href="/start/">Start here</a>
     <b>Find help</b><a href="/#find">Pick a problem</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a>
-    <b>Learn the basics</b><a href="/ai-safety/">Is AI safe?</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/words/">Word list</a><a href="/news/">What's new</a>
+    <b>Learn the basics</b><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/words/">Word list</a><a href="/news/">What's new</a>
     <b>Holidays</b><a href="/thanksgiving/">Thanksgiving</a><a href="/gift/">Christmas gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a>
     <a class="btn btn-gold" href="/#buy" style="margin-top:8px;justify-content:center">Get the handbook</a>
   </div></details>
 </div></header>
 <main id="main">
 <!--P:home-->
-<a class="topnote" href="#today" id="topnote"><span class="tn-tag">Today's Boomer Helper</span><span class="tn-text" id="topnoteText">Thanksgiving is Thursday. Let AI do the busywork.</span><span class="tn-go">Scroll down to see it ↓</span></a>
+<a class="topnote" href="#today" id="topnote"><span class="tn-tag">Today's Boomer Helper</span><span class="tn-text" id="topnoteText">Holiday letters, cards and greetings. Let AI help with the words.</span><span class="tn-go">Scroll down to see it ↓</span></a>
 <section class="hero" aria-labelledby="hero-h"><div class="inner hero-grid">
   <div>
     <p class="eyebrow">AI made simple · Plain English · No tech background needed</p>
@@ -473,7 +491,7 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
       </form>
       <p class="note">Or <a href="#find">pick a common problem</a>. There are no wrong questions.</p>
     </div>
-    <div class="trust"><span>Rankings are never for sale</span><span>Checked November 2026</span><span>No tech skills needed</span></div>
+    <div class="trust"><span>Rankings are never for sale</span><span>Checked November 28, 2026</span><span>No tech skills needed</span></div>
   </div>
   <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 420 470">
 <defs>
@@ -512,6 +530,16 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
     <a class="path" href="#buy"><span class="num">3</span><h3>Want it on paper?</h3><p>The handbook: 100 things to ask AI, in big easy-to-read type. A great gift.</p><span class="more">See the handbook →</span></a>
   </div>
 </div></section>
+<section class="band tight giftband" aria-labelledby="gift-h"><div class="inner"><div class="giftbox">
+  <div><span class="lvtag">Christmas gift for Mom, Dad or Grandma</span>
+  <h2 id="gift-h">Give them the confidence to use AI.</h2>
+  <p>Plain words, easy-to-read type, and 100 things to ask, with the exact words to type. They keep it by the chair.</p>
+  <p class="giftfree">Home for the holidays? <a href="/set-up-ai-for-parents/">Set it up for them in 20 minutes (free)</a> · <a href="/family-code-word/">Pick a family code word</a></p></div>
+  <div class="giftopts">
+    <a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" target="_blank" rel="noopener">Paperback on Amazon, $12.99<small>A real book to wrap</small></a>
+    <a class="btn btn-ghost" href="https://theboomersaipassage.gumroad.com/l/wpfolg" target="_blank" rel="noopener">Instant PDF, $19<small>Print it tonight</small></a>
+  </div>
+</div></div></section>
 <!--/P:home-->
 <!--P:home-->
 <section class="band alt" id="find" aria-labelledby="lv-h"><div class="inner">
@@ -649,7 +677,7 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
       <li><b>Start small:</b> a reminder, a recipe order, a simple form.</li>
     </ol>
   </div>
-  <p class="note">Checked November 2026. We update this report card every week as agents get easier and safer.</p>
+  <p class="note">Checked November 28, 2026. We update this report card every week as agents get easier and safer.</p>
 </div></section>
 <!--/P:agents-->
 <!--P:home-->
@@ -692,7 +720,7 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
 <section class="band alt" aria-labelledby="news-h"><div class="inner">
   <span class="eyebrow">What's new</span>
   <h2 id="news-h">New in AI this month</h2>
-  <p class="note">What changed lately, and whether you need to care. Checked November 2026.</p>
+  <p class="note">What changed lately, and whether you need to care. Checked November 28, 2026.</p>
   <div class="news" id="news"></div>
 </div></section>
 <!--/P:news-->
@@ -753,7 +781,7 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
   <a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#173462" stroke="#e3b35a" stroke-width="2"/><path d="M9 27 Q20 7 31 27" fill="none" stroke="#e3b35a" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="18" r="4.2" fill="#e3b35a"/><path d="M8.5 29.5h23" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>The Boomer's <b>AI Passage</b></span></a>
   <p>From Curious to Confident. No hype. No jargon. Just what it can do for you.</p>
   <nav class="footlinks" aria-label="Footer">
-    <a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/thanksgiving/">Thanksgiving</a><a href="/gift/">Gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/news/">What's new</a><a href="/share/">Share your story</a><a href="https://theboomersaipassage.gumroad.com/l/wpfolg">The Handbook</a>
+    <a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/picks/">Our picks</a><a href="/agents/">Agents report card</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/thanksgiving/">Thanksgiving</a><a href="/gift/">Gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/news/">What's new</a><a href="/share/">Share your story</a><a href="https://theboomersaipassage.gumroad.com/l/wpfolg">The Handbook</a>
   </nav>
   <p class="fine">Prices are US list prices checked in November 2026 and change often. Confirm on the tool's own site before you pay. No company can pay for a higher ranking. If we ever earn a fee from a link, we say so, and it never changes the order.</p>
 </div></footer>
@@ -939,6 +967,29 @@ const P = [
     steps:["Open the app and start voice mode.","Tell a story.","Ask it to write it up cleanly."],
     say:"I'm going to tell you about my first job. Afterwards, write it up as a short story."}
   ]},
+ {id:"holiday", icon:"Write", title:"How do I write a holiday letter or Christmas cards with AI?", sub:"Family news, card notes, Hanukkah and Christmas greetings",
+  keys:["holiday letter","christmas letter","christmas","holiday","hanukkah card","kwanzaa","christmas card","christmas cards","holiday card","holiday cards","hanukkah","card notes","family newsletter","season's greetings","year in review","annual letter"],
+  picks:[
+   {t:"claude", best:"Best for a warm family letter", why:"Tell it your year in a few lines. It writes a letter that sounds like you, not like a robot.",
+    steps:["Go to claude.ai and make a free account.","Type the year's news: trips, grandkids, health, the dog.","Ask for changes: \"shorter\", \"funnier\", \"more like me\"."],
+    say:"Write our family holiday letter. This year: our granddaughter started kindergarten, we drove to the Grand Canyon, and Bob finally retired. Warm, a little funny, under 250 words."},
+   {t:"canva", best:"Best for a card with a photo", why:"Pick a ready-made card, add your family photo, and let it suggest the words.",
+    steps:["Go to canva.com and search \"Christmas card\" or \"Hanukkah card\".","Pick one and add your photo.","Print at home or order prints."],
+    say:"Christmas card with a family photo, red and green, with the words: Love and joy from the Smith family."},
+   {t:"chatgpt", best:"Best for many short card notes", why:"Gives you a fresh line for each person on your list, fast.",
+    steps:["Open the ChatGPT app.","List who the cards are for, one line each.","Copy each note into a card."],
+    say:"Write a short, personal note for each card: my sister Ann (loves gardening), our old neighbors the Garcias, and my college roommate Tom. Two sentences each."}
+  ]},
+ {id:"medicare", icon:"Compare", title:"Can AI help me compare Medicare plans before December 7?", sub:"Open enrollment, drug plans, what changed",
+  keys:["medicare plan","medicare plans","open enrollment","part d","drug plan","medicare advantage","compare medicare","annual notice","notice of change","supplement","medigap","switch plans"],
+  picks:[
+   {t:"claude", best:"Best for reading the long plan letters", why:"Upload your plan's \"Annual Notice of Change\" and it tells you, in plain words, what changes next year.",
+    steps:["Black out your Medicare number and name first.","Upload a photo or PDF of the letter at claude.ai.","Ask what changes, and what to check at Medicare.gov."],
+    say:"This is my Medicare plan's Annual Notice of Change. In plain words: what costs more next year, what costs less, and are any of my drugs affected? My drugs are: [list]."},
+   {t:"chatgpt", best:"Best for questions out loud", why:"Talk it through on your phone. Good for learning the words: premium, deductible, formulary.",
+    steps:["Open the ChatGPT app and tap the microphone.","Ask your question in your own words.","Write down what to check before you choose."],
+    say:"Explain Medicare Advantage versus Original Medicare with a supplement, in simple words. What questions should I ask before December 7?"}
+  ]},
  {id:"build", icon:"Build", title:"Build a tiny app without coding", sub:"\"Vibe coding\" for beginners",
   keys:["app","build","make an app","website","code","coding","vibe","program","tool","tracker","spreadsheet"],
   picks:[
@@ -962,9 +1013,9 @@ const P = [
 ];
 
 const NEWS = [
-  {date:"Nov 2026", title:"AI price plans changed again", body:"OpenAI, Google and Anthropic reworked their plans in October. Cheaper starter plans now exist (Gemini from about $5, ChatGPT Go about $8). Do you need to care? Only if you pay. The free versions still work for most people."},
-  {date:"Nov 2026", title:"Claude added a personal finance tool", body:"Anthropic's Claude can now help you look over your spending. Do you need to care? Maybe. Follow the safety rule: never type in full account numbers."},
-  {date:"Nov 2026", title:"Perplexity launched AI \"agents\"", body:"An agent is an AI that does a series of steps for you, not just answers a question. These are aimed at work tasks for now. Do you need to care? Some agents are ready now. See our Agents report card."}
+  {date:"Nov 22, 2026", title:"Holiday scams now use AI voices", body:"Police and the FBI warn that scammers copy a family member's voice to fake an emergency. People 60 and over reported $7.7 billion in fraud losses in 2025, up 59%. Do you need to care? Yes. Pick a family code word. If a call asks for money, hang up and call back on a number you know."},
+  {date:"Nov 12, 2026", title:"Google Gemini got a free upgrade", body:"Google made its new Gemini 4 \"Hydrogen\" model the standard for everyone. Gemini can also now show you a summary of what it remembers about you, and you can change it. Do you need to care? A little. Nothing to do. It just answers better, for free."},
+  {date:"Nov 10, 2026", title:"Pixel phones: Gemini can run errands", body:"On Google Pixel 10 phones, Gemini can now order groceries, call a ride and book a table for you. In the US it can even make some phone calls for you. Do you need to care? Only if you own a Pixel 10. Try it with a helper first, and check every order before it's placed."}
 ];
 
 const GLOSS = [
@@ -999,6 +1050,8 @@ const GLOSS = [
  ["Two-step verification","A second check, like a code texted to you, when you log in. It keeps others out.","Like a deadbolt on top of the lock."],
  ["Browser","The program you use to visit websites: Chrome, Safari, Edge.","Like the window you look at the internet through."],
  ["Link","Words or a button you tap to go to a web page. Don't tap links from strangers.","Like a door to another room."],
+ ["Code word","A secret word only your family knows. Ask for it if a call about money seems odd.","Like a password for your family."],
+ ["Smart glasses","Glasses with a tiny camera and speaker, so an AI can see what you see and answer out loud.","Like a helper whispering in your ear."],
  ["Accessibility","Features that help with eyesight, hearing or hands, like bigger text and read-aloud.","Like reading glasses for your phone."]
 ];
 const RATE = {chatgpt:[5,4], claude:[4,4], gemini:[4,5], copilot:[4,4], perplexity:[4,4], otter:[4,3], myheritage:[4,3],
@@ -1023,6 +1076,14 @@ const AGENTS = [
   what:"Ask ChatGPT to do a task online, like planning a meal and filling a shopping cart. It uses its own browser.",
   cost:"Paid ChatGPT plans only, with monthly limits.",
   note:"Availability has changed this year. Check your ChatGPT tools menu."},
+ {s:"y", name:"Gemini on Pixel 10 phones", maker:"Google", url:"https://gemini.google.com",
+  what:"On a Pixel 10, ask out loud and Gemini can order groceries, call a ride, book a table, or make a simple phone call for you.",
+  cost:"Free on Pixel 10 phones. New in November 2026.",
+  note:"Useful, but new. Try it with a helper and check every order before it goes through."},
+ {s:"r", name:"Claude Duet", maker:"Anthropic", url:"https://claude.ai",
+  what:"An assistant that works next to you on longer jobs over time.",
+  cost:"Test version for paid Claude Pro and Max plans in the US, by waitlist.",
+  note:"Early test only. Wait."},
  {s:"r", name:"ChatGPT Dots", maker:"OpenAI", url:"https://chatgpt.com",
   what:"Always-on agents that keep working after you close the app.",
   cost:"Only on the top ChatGPT Pro plan (about $200 a month), rolling out slowly.",
@@ -1030,7 +1091,7 @@ const AGENTS = [
  {s:"r", name:"Gemini agent", maker:"Google", url:"https://gemini.google.com",
   what:"Google's agent that works across Gmail, Calendar and Chrome for you.",
   cost:"Business customers first. Google says it's coming to the regular Gemini app.",
-  note:"Not here yet for everyday users. We'll tell you when it is."}
+  note:"Not here yet on most phones and computers. Pixel 10 owners can try some errands now (see above)."}
 ];
 const PICKS_MAIN = [["chatgpt","Our #1 pick to start","Best all-rounder. Easy phone app with voice. Writes, explains, plans, makes pictures."],
  ["claude","Best for writing","Careful writing, long documents and life stories. Builds simple apps for you."],
@@ -1051,16 +1112,16 @@ function renderPicks(id, list){
     return `<article class="pick"><span class="badge">${b}</span><h4>${t.name}</h4><p>${w}</p>${rateHTML(k)}<p class="cost">${t.cost}</p><a href="${t.url}" target="_blank" rel="noopener">Open ${t.name}</a></article>`; }).join("");
 }
 const SEASON = {
- tag:"Thanksgiving week · Thursday, November 26",
- title:"Thanksgiving is Thursday. Let AI do the busywork.",
- intro:"Copy one, change the details, press Enter. Then check the scam alert before Black Friday.",
+ tag:"Hanukkah begins at sundown Friday, Dec 4 · Medicare deadline Monday, Dec 7 · Christmas cards",
+ title:"Holiday letters, cards and greetings. Let AI help with the words.",
+ intro:"Copy one, change the details, press Enter. And set a family code word before the holiday scam calls start.",
  items:[
-  ["Shopping list","We're hosting 12 people for Thanksgiving: turkey, stuffing, mashed potatoes, green beans and two pies. Make me one shopping list, grouped by store aisle."],
-  ["Thanksgiving timeline","We're eating at 3 p.m. Make me a cooking timeline for a 16-pound turkey, stuffing, mashed potatoes and two pies, with one oven."],
-  ["Grandma's recipe card","[Take a photo of the handwritten card and upload it.] Type out this recipe clearly, and make it for 12 people."],
-  ["A grace or toast","Write a short Thanksgiving grace for our family. Warm, simple, and under one minute to read."],
-  ["Black Friday scam check","I got this text about a Black Friday deal or a package delivery: [paste it]. Is it a scam? What should I do? Don't tell me to click any link."],
-  ["Medicare deadline","Medicare open enrollment ends December 7. Explain in plain words what I should compare before then."]
+  ["Family holiday letter","Write our holiday letter. This year: [3 or 4 bits of family news]. Warm, a little funny, under 250 words."],
+  ["Christmas card notes","Write a short, personal note for each card: [name and one thing about them, one per line]. Two sentences each."],
+  ["Hanukkah greeting","Write a warm Hanukkah message for my grandchildren, with a simple line about why we light the candles. Short enough for a text."],
+  ["Gift ideas","Give me 10 gift ideas under $40 for my [grandson, age 12] who likes [soccer and video games]."],
+  ["Family code word","Help me explain to my family why we need a secret code word for phone calls about money, in a short, friendly text message."],
+  ["Medicare deadline","Medicare open enrollment ends December 7. Explain in plain words what I should compare before then, and where to get free help."]
  ]
 };
 const STARTERS = [
@@ -1105,7 +1166,7 @@ const LEVELS = [
 ];
 const LV = {letter:1, meals:1, trip:1, identify:1, language:1,
             bill:2, scam:2, photos:2, vision:2, tech:2,
-            doctor:3, record:3, buy:3, organize:3,
+            doctor:3, record:3, buy:3, organize:3, medicare:3, holiday:4,
             grandkids:4, memoir:4, build:5};
 P.forEach(p => p.level = LV[p.id]);
 
@@ -1254,5 +1315,7 @@ $id("starters").innerHTML = STARTERS.map(s =>
 </script>
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.dd[open],details.mobilenav[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});document.querySelectorAll("details.dd").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details.dd[open]").forEach(function(o){if(o!==d)o.removeAttribute("open");});});});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.dd[open],details.mobilenav[open]").forEach(function(d){d.removeAttribute("open");});});</script>
 <script>(function(){var AQ=function(t){return "https://chatgpt.com/?q="+encodeURIComponent(t)},CQ=function(t){return "https://claude.ai/new?q="+encodeURIComponent(t)};function cp(t){try{navigator.clipboard&&navigator.clipboard.writeText(t)}catch(e){}}function dec(){document.querySelectorAll(".copy:not([data-ask])").forEach(function(c){c.setAttribute("data-ask","1");var t=c.getAttribute("data-say");if(!t)return;var card=c.closest(".card.opt");if(card){card.querySelectorAll('a[href^="https://chatgpt.com"]').forEach(function(a){a.href=AQ(t);a.textContent="Ask ChatGPT (words already typed in) ›"});card.querySelectorAll('a[href^="https://claude.ai"]').forEach(function(a){a.href=CQ(t);a.textContent="Ask Claude (words already typed in) ›";a.addEventListener("click",function(){cp(t)})});return}c.classList.add("copy-sm");var d=document.createElement("div");d.className="ask";d.innerHTML='<a class="askbtn" target="_blank" rel="noopener" href="'+AQ(t)+'">Ask ChatGPT ›<small>No account needed. Your question is already typed in.</small></a><span class="askalt">Or ask <a target="_blank" rel="noopener" href="'+CQ(t)+'" data-cp="1">Claude</a> or <a target="_blank" rel="noopener" href="https://gemini.google.com" data-cp="1">Gemini</a>. We copy your question so you can paste it.</span>';d.querySelectorAll("[data-cp]").forEach(function(a){a.addEventListener("click",function(){cp(t)})});c.parentNode.insertBefore(d,c)})}dec();new MutationObserver(dec).observe(document.body,{childList:true,subtree:true})})();</script>
+<div class="textsize" role="group" aria-label="Text size"><span>Text size</span><button type="button" data-ts="0" aria-label="Normal text">A</button><button type="button" data-ts="1" aria-label="Bigger text">A+</button><button type="button" data-ts="2" aria-label="Biggest text">A++</button></div>
+<script>(function(){var h=document.documentElement;function set(n){h.classList.remove("ts1","ts2");if(n>0)h.classList.add("ts"+n);document.querySelectorAll(".textsize button").forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-ts")==n));});try{localStorage.setItem("ts",n);}catch(e){}}var n=0;try{n=+localStorage.getItem("ts")||0;}catch(e){}set(n);document.querySelectorAll(".textsize button").forEach(function(b){b.addEventListener("click",function(){set(+b.getAttribute("data-ts"));});});})();</script>
 </body>
 </html>

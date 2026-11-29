@@ -409,4 +409,21 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
 .askbtn{display:block;background:#10a37f;color:#fff!important;text-decoration:none;font-weight:800;font-size:1.15rem;padding:14px 18px;border-radius:12px;text-align:center;box-shadow:0 2px 0 rgba(0,0,0,.15)}
 .askbtn small{display:block;font-weight:500;font-size:.9rem;opacity:.95;margin-top:2px}
 .askalt{font-size:.95rem}
+.hero .ask{background:#fff!important;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)!important;padding:28px!important;border-radius:14px;gap:12px;margin:24px 0 0}
+@media (max-width:600px){.hero .ask{padding:18px!important}}
 .copy.copy-sm{background:transparent;color:var(--navy);border:1.5px solid var(--navy);font-size:.9rem;padding:6px 12px;justify-self:start}
+.textsize{position:fixed;right:12px;bottom:12px;z-index:50;display:flex;align-items:center;gap:4px;background:#0f2240;color:#fff;border:2px solid #e3b35a;border-radius:999px;padding:4px 6px 4px 14px;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:16px}
+.textsize span{font-weight:700;margin-right:4px}
+.textsize button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:transparent;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.textsize button[data-ts="1"]{font-size:19px}.textsize button[data-ts="2"]{font-size:22px}
+.textsize button[aria-pressed="true"]{background:#e3b35a;color:#0f2240}
+html.ts1{font-size:115%}html.ts1 body{font-size:23px}
+html.ts2{font-size:130%}html.ts2 body{font-size:26px}
+@media (max-width:600px){.textsize span{display:none}.textsize{padding:4px}}
+@media print{.textsize{display:none}}
+.giftband{background:#fff8ea;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.giftbox{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.giftbox h2{margin:.3em 0}.giftfree{font-size:1rem}
+.giftopts{display:grid;gap:12px}.giftopts .btn{flex-direction:column;gap:2px}.giftopts small{font-weight:500;font-size:.9rem}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--navy)}
+@media (max-width:760px){.giftbox{grid-template-columns:1fr}}

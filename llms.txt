@@ -18,15 +18,18 @@
 - [Make something fun for the grandkids](https://boomersaipassage.com/problems/grandkids/): our top pick is ChatGPT.
 - [Research a big purchase](https://boomersaipassage.com/problems/buy/): our top pick is Perplexity.
 - [Write my life story or family history](https://boomersaipassage.com/problems/memoir/): our top pick is Claude.
+- [How do I write a holiday letter or Christmas cards with AI?](https://boomersaipassage.com/problems/holiday/): our top pick is Claude.
+- [Can AI help me compare Medicare plans before December 7?](https://boomersaipassage.com/problems/medicare/): our top pick is Claude.
 - [Build a tiny app without coding](https://boomersaipassage.com/problems/build/): our top pick is Claude.
 - [Organize my week and reminders](https://boomersaipassage.com/problems/organize/): our top pick is Google Gemini.
 
 ## Reference
-- [AI word list](https://boomersaipassage.com/words/): plain-English definitions of 32 AI terms
+- [AI word list](https://boomersaipassage.com/words/): plain-English definitions of 34 AI terms
 - [Start here: what AI is, what you need, safety rules](https://boomersaipassage.com/start/)
 - [Our AI picks and how we rank](https://boomersaipassage.com/picks/)
 - [AI agents report card](https://boomersaipassage.com/agents/)
 - [AI news this month](https://boomersaipassage.com/news/)
+- [A family code word stops AI voice scams.](https://boomersaipassage.com/family-code-word/): Pick a secret word with your family in person. If anyone calls in a hurry asking for money, ask for the word. No word? Hang up and call them back on the number you already have.
 - [Set up AI for Mom and Dad in 20 minutes.](https://boomersaipassage.com/set-up-ai-for-parents/): Install one official AI app (ChatGPT, Claude or Gemini) on their phone, show them the microphone button, make the text bigger, save a scam-check request in their notes, and leave them a printed guide.
 - [Let AI help with Thanksgiving.](https://boomersaipassage.com/thanksgiving/): Open any free AI helper (ChatGPT, Claude or Gemini), copy one of the requests below, change the details, and press Enter. It answers in seconds.
 - [A gift for Mom, Dad, Grandma or Grandpa who's curious about AI.](https://boomersaipassage.com/gift/): The Boomer's AI Passage handbook: an instant PDF ($19) with 100 things to ask AI, the AI word list, five safety rules and a gift page to sign. Print it or give it on a tablet.

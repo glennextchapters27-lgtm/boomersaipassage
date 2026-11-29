@@ -4,22 +4,59 @@ const say = (label, text) => `<div class="say"><b>${label}</b><span>${text}</spa
 
 module.exports = (GUMROAD) => [
 {
+  slug: "family-code-word",
+  title: "Family Code Word: How to Stop AI Voice Scams in 5 Minutes | The Boomer's AI Passage",
+  desc: "Scammers can copy a grandchild's voice with AI. A family code word stops them. How to pick one, how to use it, and what to do if a call asks for money.",
+  eyebrow: "Safety · AI voice scams",
+  h1: "A family code word stops AI voice scams.",
+  lede: "Scammers can now copy a loved one's voice from a short video online. It sounds exactly like them. A secret word only your family knows is the simplest fix.",
+  answer: "Pick a secret word with your family in person. If anyone calls in a hurry asking for money, ask for the word. No word? Hang up and call them back on the number you already have.",
+  body: () => `
+<h2>Why this matters now</h2>
+<p>People 60 and over reported $7.7 billion lost to scams in 2025, up 59% in one year (FBI). The FBI and the FTC both warn that scammers use AI to copy a family member's voice and fake an emergency: a car crash, an arrest, a hospital bill.</p>
+<h2>Set it up in 5 minutes</h2>
+<ol class="steps">
+<li><b>Pick the word together, in person.</b> The holidays are perfect. Never by text or email.</li>
+<li><b>Make it odd.</b> Not a pet's name, birthday or street. Those are online. Try a silly pair: "purple pancake".</li>
+<li><b>Agree on the rule.</b> Any call or message about money in a hurry? Ask for the word first.</li>
+<li><b>No word? Hang up.</b> Call them back on the number you already have. Real family won't mind.</li>
+<li><b>Practice once a year.</b> Ask "What's our word?" at the next family dinner.</li>
+</ol>
+${say("Send this to your family", "Help me write a short, friendly text to my family. I want us to pick a secret code word for any phone call about money, because scammers can now copy voices with AI. Keep it light, not scary.")}
+${say("Got a strange call or text?", "I just got a call or message that might be a scam: [describe it, but don't share any account numbers]. What are the warning signs, and what should I do now?")}
+<h2>Signs it's a scam</h2>
+<ul>
+<li>It's urgent. "Don't tell Mom." "I need it today."</li>
+<li>They want gift cards, a wire, crypto or cash sent by courier.</li>
+<li>The voice sounds right, but the story is odd.</li>
+</ul>
+<p>Lost money? Call your bank right away, then report it at <a href="https://www.ic3.gov" rel="noopener">ic3.gov</a> or <a href="https://reportfraud.ftc.gov" rel="noopener">reportfraud.ftc.gov</a>. The free AARP Fraud Watch Helpline is 877-908-3360.</p>
+<h2>Keep everyone safe this year</h2>
+<p>Our handbook puts the code word and five other safety rules on one page, ready for the fridge. <a href="/gift/">See the handbook</a>.</p>`,
+  faq: [
+    ["What is a family code word?", "A secret word or phrase only your family knows. If someone calls asking for money in an emergency, you ask for the word. The FBI recommends it."],
+    ["Can AI really copy a voice?", "Yes. A few seconds of a video posted online can be enough. That's why a familiar voice is no longer proof."],
+    ["What if they don't know the word?", "Hang up and call the person back on the number you already have. If it was real, they'll understand."]]
+},
+{
   slug: "set-up-ai-for-parents",
-  title: "Set Up AI for Your Parents This Christmas: 5 Easy Steps | The Boomer's AI Passage",
+  title: "Set Up AI for Your Parents This Christmas: 6 Easy Steps | The Boomer's AI Passage",
   desc: "Home for the holidays? Spend 20 minutes setting up a free AI helper on your parents' phone: the right app, voice mode, bigger text, a scam-check habit, and a printed guide.",
   eyebrow: "For grown kids, home for the holidays",
   h1: "Set up AI for Mom and Dad in 20 minutes.",
   lede: "You're home for the holidays and they're curious. Here's exactly what to set up, so it still works after you leave.",
   answer: "Install one official AI app (ChatGPT, Claude or Gemini) on their phone, show them the microphone button, make the text bigger, save a scam-check request in their notes, and leave them a printed guide.",
   body: () => `
-<h2>The 5 steps</h2>
+<h2>The 6 steps</h2>
 <ol class="steps">
 <li><b>Install one official app.</b> ChatGPT (by OpenAI), Claude (by Anthropic) or Gemini (by Google). Pick one, not three. Check the maker's name; copycat apps exist. Put it on their home screen.</li>
 <li><b>Show them the microphone.</b> Most people over 60 find talking easier than typing. Have them ask one real question out loud while you watch.</li>
 <li><b>Make the text bigger.</b> iPhone: Settings, then Display &amp; Brightness, then Text Size. Android: Settings, then Display, then Font size.</li>
 <li><b>Save a scam-check habit.</b> Put the request below in their Notes app, so they can paste any suspicious text into the AI before they click.</li>
 <li><b>Leave something on paper.</b> Print our <a href="/start/">Start here page</a> (free) or give <a href="/gift/">the handbook</a>.</li>
+<li><b>Pick a family code word.</b> AI can copy a voice. A secret word stops the fake "emergency" call. <a href="/family-code-word/">How to set one up</a>.</li>
 </ol>
+<div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Give the paperback, $12.99</a><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a></div>
 ${say("Save this in their Notes", "Is this a scam? What are the warning signs? [paste the message here, but don't click any link in it]")}
 <h2>Their first three questions</h2>
 ${say("Something useful today", "I'm new to AI. In simple words, what are 5 useful things you could help me with this week?")}
@@ -109,7 +146,7 @@ ${say("Medicare deadline", "Medicare open enrollment ends December 7. Explain in
 <li>Print it at home or at an office store (8.5 × 11), or load it on their tablet.</li>
 <li>Sign the gift page. Then sit with them for ten minutes and try the first question together.</li>
 </ol>
-<div class="cta"><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Get the Handbook, $19</a><a href="https://www.etsy.com/shop/BoomersAIPassage" rel="noopener">Also on Etsy</a></div>
+<div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Paperback on Amazon, $12.99</a><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a><a href="https://www.etsy.com/shop/BoomersAIPassage" rel="noopener">Also on Etsy</a></div>\n<p>Want a real book to wrap? Choose the paperback. Need it tonight? Choose the PDF and print it.</p>
 <h2>Not sure yet?</h2>
 <p>Everything starts free on this website. Send them <a href="/start/">Start here</a> and see if it clicks.</p>`,
   faq: [
