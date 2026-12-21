@@ -58,7 +58,7 @@ ${extra}
     <a href="/start/">Start here</a>
     <details class="dd"><summary>Find help</summary><div class="dd-panel">
       <a href="/#find">Pick a problem<small>Get the right AI and the words to type</small></a>
-      <a href="/problems/">Every problem<small>All 19, by step</small></a>
+      <a href="/problems/">Every problem<small>All ${P.length}, by step</small></a>
       <a href="/picks/">Our picks<small>Which AI for which job</small></a>
       <a href="/agents/">Agents report card<small>What AI can do on its own</small></a>
     </div></details>
@@ -134,7 +134,7 @@ const foot = `
 <footer class="sitefoot"><div class="inner">
   <a class="logo" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#173462" stroke="#e3b35a" stroke-width="2"/><path d="M9 27 Q20 7 31 27" fill="none" stroke="#e3b35a" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="18" r="4.2" fill="#e3b35a"/><path d="M8.5 29.5h23" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg><span>The Boomer's <b>AI Passage</b></span></a>
   <p>From Curious to Confident. No hype. No jargon. Just what it can do for you.</p>
-  <nav class="footlinks" aria-label="Footer"><a href="/">Home</a><a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/christmas-hanukkah/">Christmas &amp; Hanukkah</a><a href="/gift/">Gift idea</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/share/">Share your story</a></nav>
+  <nav class="footlinks" aria-label="Footer"><a href="/">Home</a><a href="/start/">Start here</a><a href="/problems/">Every problem</a><a href="/chatgpt-for-seniors/">ChatGPT guide</a><a href="/ai-safety/">Is AI safe?</a><a href="/family-code-word/">Family code word</a><a href="/christmas-hanukkah/">Christmas &amp; Hanukkah</a><a href="/gift/">Gift idea</a><a href="/gift-for-grandparents/">Gift for grandparents</a><a href="/set-up-ai-for-parents/">Set up AI for parents</a><a href="/words/">Word list</a><a href="/share/">Share your story</a></nav>
   <p class="fine">Prices change often; checked ${new Date().toLocaleString("en-US", { month: "long", year: "numeric" })}. Rankings are never for sale.</p>
 </div></footer>
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.dd[open],details.mobilenav[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open");});});document.querySelectorAll("details.dd").forEach(function(d){d.addEventListener("toggle",function(){if(d.open)document.querySelectorAll("details.dd[open]").forEach(function(o){if(o!==d)o.removeAttribute("open");});});});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.dd[open],details.mobilenav[open]").forEach(function(d){d.removeAttribute("open");});});</script>
@@ -179,6 +179,7 @@ for (const p of P) {
   <h1>${esc(p.title)}</h1>
   <p class="lede">${esc(p.sub)}</p>
   <p class="answer"><b>Short answer:</b> ${esc(answer)}</p>
+  <button class="btn printbtn" type="button" onclick="window.print()">Print this page</button>
   <h2>Our picks, best first</h2>
   ${cards}
   <p class="note">Ranked by: does the job well, easy to use, good value, and trustworthy. No company can pay for a spot.</p>

@@ -132,7 +132,7 @@ ${say("Something personal", "Help me write a short note to my granddaughter for 
   slug: "christmas-hanukkah",
   title: "How to Use AI for Christmas and Hanukkah: 14 Things to Ask (Exact Words) | The Boomer's AI Passage",
   desc: "Fourteen easy ways to let a free AI helper handle holiday busywork: Christmas card notes, a holiday letter, a Hanukkah greeting, gift lists, a dinner timeline, games for the grandkids. Copy the exact words.",
-  eyebrow: "Hanukkah begins Friday, Dec 4 · Christmas Friday, Dec 25",
+  eyebrow: "Christmas Friday, Dec 25 · Kwanzaa begins Saturday, Dec 26",
   h1: "Let AI help with Christmas and Hanukkah.",
   lede: "Keep the traditions. Let AI do the busywork. Fourteen things to ask, with the exact words to copy.",
   answer: "Open any free AI helper (ChatGPT, Claude or Gemini), copy one of the requests below, change the details, and press Enter. It answers in seconds.",
@@ -162,6 +162,7 @@ ${say("Your question", "I have an 8-pound fully cooked spiral ham and we eat Chr
 ${say("Christmas card notes", "Write a short, personal note for each card: [name and one thing about them, one per line]. Two sentences each.")}
 ${say("Family holiday letter", "Write our family holiday letter. This year: [3 or 4 bits of family news]. Warm, a little funny, under 250 words.")}
 ${say("Hanukkah greeting", "Write a warm Hanukkah message for my grandchildren, with a simple line about why we light the candles. Short enough for a text.")}
+${say("Kwanzaa greeting", "Write a short Kwanzaa greeting for my family, with one simple line about the principle for today. Warm and brief.")}
 <h2>Gifts</h2>
 ${say("Gift ideas", "Give me 10 gift ideas under $40 for my [grandson, age 12] who likes [soccer and video games].")}
 ${say("Eight nights of gifts", "Help me plan small Hanukkah gifts for 8 nights for [2 grandkids, ages 6 and 9]. Mostly under $10, a few homemade, one bigger gift on the last night.")}
@@ -176,7 +177,7 @@ ${say("Christmas Eve games", "Suggest 5 indoor games for kids ages 6 to 12 on Ch
 ${say("A story for bedtime", "Write a short, cozy holiday bedtime story starring my grandkids [names] and our dog [name]. Five minutes to read aloud.")}
 <h2>Stay safe this season</h2>
 ${say("Package scam check", "I got this text about a package delivery: [paste it]. Is it a scam? What should I do? Don't tell me to click any link.")}
-${say("Medicare deadline", "Medicare open enrollment ends December 7. Explain in plain words what I should compare before then.")}
+${say("Gift card check", "Someone wants me to pay with gift cards for [what they said]. Is this a scam? What should I do? Answer in plain words.")}
 <p class="note">AI can make mistakes. Check cooking times and food safety with a trusted source, and never type in account numbers or passwords. And <a href="/family-code-word/">pick a family code word</a> before the holiday scam calls start.</p>
 <p>New to AI? <a href="/start/">Start here: what it is, in five minutes</a>.</p>`,
   faq: [
@@ -215,6 +216,65 @@ ${say("Medicare deadline", "Medicare open enrollment ends December 7. Explain in
     ["Is this a good gift for someone who has never used AI?", "Yes. It starts from zero: what AI is, what they need (a phone, tablet or computer they already own), and the first thing to type."],
     ["Is it a printed book?", "It's an instant PDF you can print at home or at an office store, or read on a tablet. Prefer a printed copy? The paperback is on Amazon for $12.99."],
     ["How much does it cost?", "$19, one time. The AI tools it teaches have free versions."]]
+},
+{
+  slug: "last-minute-gift",
+  title: "Last-Minute Gift for Mom or Dad: Instant AI Handbook | The Boomer's AI Passage",
+  desc: "Need a last-minute gift for a parent or grandparent? An instant PDF handbook that makes AI simple and safe, plus a free family code word page. Ready in minutes.",
+  eyebrow: "Last-minute gift",
+  h1: "A last-minute gift for Mom or Dad, ready in five minutes.",
+  lede: "No shipping. No wrapping paper. Buy it, print it, sign it. Then spend ten minutes trying it together.",
+  answer: "Buy The Boomer's AI Passage handbook as an instant PDF ($19). Download it right away. Print it at home or at an office store, sign the gift page, and tuck it in a card.",
+  body: () => `
+<h2>Why it works as a gift</h2>
+<ul>
+<li><b>It's about them, not the tech.</b> Letters, recipes, old photos, the grandkids.</li>
+<li><b>It keeps them safe.</b> Five rules against AI scams, and the family code word.</li>
+<li><b>It gives you time together.</b> The best part is sitting down and trying the first question side by side.</li>
+</ul>
+<h2>Three steps, tonight</h2>
+<ol class="steps">
+<li><b>Buy the PDF.</b> You can download it in minutes.</li>
+<li><b>Print it</b> at home or at an office store (8.5 × 11). Or put it on their tablet.</li>
+<li><b>Sign the gift page.</b> Add a note. Tuck it in a card.</li>
+</ol>
+<div class="cta"><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Paperback on Amazon, $12.99</a><a href="https://www.etsy.com/shop/BoomersAIPassage" rel="noopener">Also on Etsy</a></div>
+<p>Want a real book to wrap? Check Amazon's delivery date before you buy.</p>
+${say("Write the note for the card", "Help me write a short, warm note to my dad for a gift: a simple guide to using AI. Say I'd love to try it with him. Three sentences.")}
+<h2>Try it together</h2>
+<p>Open <a href="https://chatgpt.com" rel="noopener">chatgpt.com</a>, <a href="https://claude.ai" rel="noopener">claude.ai</a> or <a href="https://gemini.google.com" rel="noopener">gemini.google.com</a> on their phone. Type one question together:</p>
+${say("A first question to share", "I'm new to AI. Help me write a short thank-you note to my family for a lovely holiday.")}
+<p>Then pick a family code word while everyone is in the same room. <a href="/family-code-word/">Here's how</a>.</p>`,
+  faq: [
+    ["What's a good last-minute gift for a parent who is curious about AI?", "An instant PDF handbook like The Boomer's AI Passage ($19). You can download and print it the same day."],
+    ["Do they need a new phone or computer?", "No. Any phone, tablet or computer from the last five years or so works. The AI tools have free versions."],
+    ["Is there a printed version?", "Yes. The paperback is $12.99 on Amazon. Check the delivery date before you order."]]
+},
+{
+  slug: "gift-for-grandparents",
+  title: "Gift for Grandma or Grandpa Who Is Curious About AI | The Boomer's AI Passage",
+  desc: "A thoughtful gift for a grandparent: an easy-to-read AI handbook (paperback $12.99 or instant PDF $19), plus a free way to save their stories with the grandkids.",
+  eyebrow: "Gift for Grandma or Grandpa",
+  h1: "A gift for Grandma or Grandpa that brings the family closer.",
+  lede: "Not another sweater. A simple, easy-to-read guide to AI, so they can write to the grandkids, save old stories and stay safe from scams.",
+  answer: "Give The Boomer's AI Passage handbook: a paperback on Amazon ($12.99) or an instant PDF ($19). It teaches AI in plain words, with 100 things to ask and five safety rules.",
+  body: () => `
+<h2>What's inside for them</h2>
+<ul>
+<li><b>It's about family.</b> Letters to the grandkids, old recipes, faded photos, their life story.</li>
+<li><b>It's easy to read.</b> Simple words, and the exact words to type.</li>
+<li><b>It keeps them safe.</b> Five rules against AI scams, and the family code word.</li>
+</ul>
+<div class="cta"><a class="btn btn-gold" href="https://www.amazon.com/dp/B0HS83RQ6X" rel="noopener">Paperback on Amazon, $12.99</a><a class="btn btn-gold" href="${GUMROAD}" rel="noopener">Instant PDF, $19</a><a href="https://www.etsy.com/shop/BoomersAIPassage" rel="noopener">Also on Etsy</a></div>
+<p>Check Amazon's delivery date before you order the paperback. Too late to ship? The PDF downloads in minutes. <a href="/last-minute-gift/">Here's how to give it tonight</a>.</p>
+<h2>Make the gift bigger: save a story together</h2>
+<p>Ask one question and record the answer on a phone. The grandkids will have it for years.</p>
+${say("Questions for Grandma or Grandpa", "Write 8 gentle questions my kids can ask their grandmother: about her childhood, her first job and our family's old traditions.")}
+<p>More ideas: <a href="/problems/stories/">save family stories with AI</a> · <a href="/family-code-word/">pick a family code word</a>.</p>`,
+  faq: [
+    ["What is a good gift for a grandparent who is curious about AI?", "An easy-to-read guide like The Boomer's AI Passage. The paperback is $12.99 on Amazon, and the instant PDF is $19."],
+    ["Do they need to buy anything else?", "No. The AI tools it teaches have free versions and work on the phone, tablet or computer they already have."],
+    ["Is it safe for older adults?", "The handbook includes five safety rules against AI scams, including the family code word for phone calls about money."]]
 },
 {
   slug: "chatgpt-for-seniors",
