@@ -258,7 +258,7 @@ ol.steps{margin:0;padding-left:1.3em;display:grid;gap:6px}
 .pagehead .lede{color:#d3dbe8;margin-top:12px}
 
 @media (max-width:520px){
-  body{font-size:18px}
+  body{font-size:20px}
   .inner{padding:0 18px}
   .ask{padding:18px}
   .go{width:100%}
@@ -420,7 +420,7 @@ input[type=text]{background:#fff;border-color:#C9D3E0;border-radius:10px}
 html.ts1{font-size:115%}html.ts1 body{font-size:23px}
 html.ts2{font-size:130%}html.ts2 body{font-size:26px}
 @media (max-width:600px){.textsize span{display:none}.textsize{padding:4px}}
-@media print{.textsize{display:none}}
+@media print{.textsize,.navyband,.fb,.newsletter,.printbtn,.article .more,.crumb,.skip{display:none!important}.card{break-inside:avoid}}
 .giftband{background:#fff8ea;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
 .giftbox{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
 .giftbox h2{margin:.3em 0}.giftfree{font-size:1rem}
